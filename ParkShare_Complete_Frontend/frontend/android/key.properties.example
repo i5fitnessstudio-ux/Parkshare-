@@ -1,0 +1,6 @@
+# Copy to android/key.properties (git-ignored, NOT included in the ZIP) to sign
+# release builds with your upload keystore. Debug builds do not need it.
+storeFile=<absolute path to your upload keystore .jks>
+storePassword=<keystore password>
+keyAlias=<key alias>
+keyPassword=<key password>

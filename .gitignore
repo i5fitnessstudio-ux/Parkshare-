@@ -1,0 +1,24 @@
+﻿.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.dump
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+
+# ParkShare runtime data and temporary files
+**/uploads/
+*.backup
+*.log
+*.err
+backend_error.txt
+backend_run.log
+e2e_*.txt
+tool/rest_out*.txt
+
+**/tool/rest_out*.txt
